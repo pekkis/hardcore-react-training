@@ -1,5 +1,5 @@
 # Pinned by version and digest: upgrades happen when we decide (Renovate proposes them).
-FROM node:26.12.1-alpine3.24@sha256:40cd011b55415bc894e45b02fdd5a5dfde056921b7d23a64c74f80497af48797 AS base
+FROM node:26.15.1-alpine3.24@sha256:dd6f241b9c59c6b93629e3b597f4581a834bce342b9834a68cd6cb264abe113f AS base
 
 FROM base AS builder
 # The version in package.json's packageManager.
